@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+/* =========================
+   🌙 THEME VARIABLES
+========================= */
+
+html {
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+body {
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+/* =========================
+   🎨 DESIGN TOKENS
+========================= */
+
+@theme {
+  --color-accent: #6c63ff;
+  --color-accent2: #ff6584;
+  --color-accent3: #43e97b;
+
+  --color-dark: #0a0a0f;
+  --color-dark2: #13131a;
+  --color-dark3: #1c1c28;
+
+  --radius-lg: 22px;
+}
+
+/* =========================
+   ✨ ANIMATIONS
+========================= */
+
+.fade-in {
+  animation: fadeIn 0.7s ease forwards;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.theme-switch {
+  animation: themePop 0.4s ease;
+}
+
+/* marquee */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
